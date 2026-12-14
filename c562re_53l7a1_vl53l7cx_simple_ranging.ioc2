@@ -115,15 +115,15 @@
     },
     {
       "id": "DAC1SH_Clock_Source",
-      "value": "LSE_inputid",
+      "value": "LSI_inputid",
       "isLocked": false,
-      "outFrequency": 32768
+      "outFrequency": 32000
     },
     {
       "id": "DAC1SH_Input_Clock",
-      "value": "32768",
+      "value": 32000,
       "isLocked": false,
-      "outFrequency": 32768
+      "outFrequency": 32000
     },
     {
       "id": "SPI1_Clock_Source",
@@ -247,9 +247,9 @@
     },
     {
       "id": "CRS_Input_Clock",
-      "value": 24000000,
+      "value": 48000000,
       "isLocked": false,
-      "outFrequency": 24000000
+      "outFrequency": 48000000
     },
     {
       "id": "Cortex_Divider",
@@ -561,6 +561,11 @@
       "name": "HAL_UART_PROJECT_USE_HAL",
       "value": 1,
       "originator": "sw-config-semaphore"
+    },
+    "HAL_SYSTEM_CORE_EXTI_CALLBACK_USER_DATA": {
+      "name": "HAL_SYSTEM_CORE_EXTI_CALLBACK_USER_DATA",
+      "value": false,
+      "originator": "7a35b146-6c2f-4e0f-b91a-6a908374b9a1"
     }
   }
 }"""
@@ -571,56 +576,56 @@
     "useCustomInstallPaths": true,
     "customPackPaths": [
       {
-        "packName": "STMicroelectronics.basic_stdio.2.0.0",
+        "packName": "STMicroelectronics.basic_stdio.2.1.0",
         "folder": "utilities/basic_stdio"
       },
       {
-        "packName": "STMicroelectronics.button_hw-part.2.0.0",
-        "folder": "misc/STMicroelectronics.button_hw-part.2.0.0"
+        "packName": "STMicroelectronics.button_hw-part.2.1.0",
+        "folder": "misc/STMicroelectronics.button_hw-part.2.1.0"
       },
       {
         "packName": "STMicroelectronics.CMSIS.6.3.0",
         "folder": "arch/cmsis"
       },
       {
-        "packName": "STMicroelectronics.crystal_hw-part.2.1.0",
-        "folder": "misc/STMicroelectronics.crystal_hw-part.2.1.0"
+        "packName": "STMicroelectronics.crystal_hw-part.2.2.0",
+        "folder": "misc/STMicroelectronics.crystal_hw-part.2.2.0"
       },
       {
-        "packName": "STMicroelectronics.esd_hw-part.2.1.0",
-        "folder": "misc/STMicroelectronics.esd_hw-part.2.1.0"
+        "packName": "STMicroelectronics.esd_hw-part.2.2.0",
+        "folder": "misc/STMicroelectronics.esd_hw-part.2.2.0"
       },
       {
-        "packName": "STMicroelectronics.led_hw-part.2.3.0",
-        "folder": "misc/STMicroelectronics.led_hw-part.2.3.0"
+        "packName": "STMicroelectronics.led_hw-part.2.5.0",
+        "folder": "misc/STMicroelectronics.led_hw-part.2.5.0"
       },
       {
-        "packName": "STMicroelectronics.led_part_drivers.2.0.0",
+        "packName": "STMicroelectronics.led_part_drivers.2.2.0",
         "folder": "part_drivers/led"
       },
       {
-        "packName": "STMicroelectronics.mcp2562fd_hw-part.2.0.0",
-        "folder": "misc/STMicroelectronics.mcp2562fd_hw-part.2.0.0"
+        "packName": "STMicroelectronics.mcp2562fd_hw-part.2.1.0",
+        "folder": "misc/STMicroelectronics.mcp2562fd_hw-part.2.1.0"
       },
       {
-        "packName": "STMicroelectronics.nucleo-c562re_hw-board.2.0.0",
-        "folder": "misc/STMicroelectronics.nucleo-c562re_hw-board.2.0.0"
+        "packName": "STMicroelectronics.nucleo-c562re_hw-board.2.1.0",
+        "folder": "misc/STMicroelectronics.nucleo-c562re_hw-board.2.1.0"
       },
       {
-        "packName": "STMicroelectronics.st-link_hw-part.2.0.0",
-        "folder": "misc/STMicroelectronics.st-link_hw-part.2.0.0"
+        "packName": "STMicroelectronics.st-link_hw-part.2.1.0",
+        "folder": "misc/STMicroelectronics.st-link_hw-part.2.1.0"
       },
       {
-        "packName": "STMicroelectronics.stm32c5xx_dfp.2.0.0",
+        "packName": "STMicroelectronics.stm32c5xx_dfp.2.1.0",
         "folder": "stm32c5xx_dfp"
       },
       {
-        "packName": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0",
+        "packName": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0",
         "folder": "stm32c5xx_drivers"
       },
       {
-        "packName": "STMicroelectronics.stm32cubemx2_templates_no_os_stm32c5.2.0.0",
-        "folder": "misc/STMicroelectronics.stm32cubemx2_templates_no_os_stm32c5.2.0.0"
+        "packName": "STMicroelectronics.stm32cubemx2_templates_no_os_stm32c5.2.1.0",
+        "folder": "misc/STMicroelectronics.stm32cubemx2_templates_no_os_stm32c5.2.1.0"
       },
       {
         "packName": "STMicroelectronics.syscalls.2.0.0",
@@ -631,7 +636,7 @@
         "folder": "misc/STMicroelectronics.vl53l7cx_hw-part.2.0.0"
       },
       {
-        "packName": "STMicroelectronics.vl53l7cx_part_drivers.1.0.0",
+        "packName": "STMicroelectronics.vl53l7cx_part_drivers.1.0.1",
         "folder": "part_drivers/vl53l7cx"
       }
     ]
@@ -764,7 +769,7 @@
     {
       "needType": "need.interrupt.lines",
       "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.0.0#HAL CORE Init and CORTEX",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.0#HAL CORE Init and CORTEX",
       "componentInstanceId": "d42bee66-956f-4abb-85ce-696202aa8a73",
       "selector": "system:DebugMonitor",
       "id": "6234bc18-a736-45cf-acdf-0b91b1bdc649",
@@ -774,7 +779,7 @@
     {
       "needType": "need.interrupt.lines",
       "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.0.0#HAL CORE Init and CORTEX",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.0#HAL CORE Init and CORTEX",
       "componentInstanceId": "d42bee66-956f-4abb-85ce-696202aa8a73",
       "selector": "system:SVC",
       "id": "7754defa-b148-485d-b811-473e4ea00cfe",
@@ -784,7 +789,7 @@
     {
       "needType": "need.interrupt.lines",
       "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.0.0#HAL CORE Init and CORTEX",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.0#HAL CORE Init and CORTEX",
       "componentInstanceId": "d42bee66-956f-4abb-85ce-696202aa8a73",
       "selector": "system:PendSV",
       "id": "90da46e7-aea2-4dba-aff8-4d62dfddc13d",
@@ -1838,7 +1843,7 @@
   ],
   "pinout-gpio-needs": [
     {
-      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.0.0#HAL CORE Init GPIO and RCC",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.1.0#HAL CORE Init GPIO and RCC",
       "componentInstanceId": "826a8632-2ccb-4dbb-ab64-92eca3b862e3",
       "needId": "ed7c9f5e-5971-497b-87b2-4a5319d8debc",
       "softwareProjectId": "b9b4b340-2033-41d1-84c6-52cf63948801",
@@ -1846,7 +1851,7 @@
       "instanceName": "RCC"
     },
     {
-      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.0.0#HAL CORE Init GPIO and RCC",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.1.0#HAL CORE Init GPIO and RCC",
       "componentInstanceId": "826a8632-2ccb-4dbb-ab64-92eca3b862e3",
       "needId": "278311d9-3802-4081-a583-0f5349d4ef0a",
       "softwareProjectId": "b9b4b340-2033-41d1-84c6-52cf63948801",
@@ -1854,7 +1859,7 @@
       "instanceName": "RCC"
     },
     {
-      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.0.0#HAL CORE GPIO DMA Init and I2C",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.1.0#HAL CORE GPIO DMA Init and I2C",
       "componentInstanceId": "ee823985-be9c-4ad4-b5d5-cffdcc715ec8",
       "needId": "7a272de7-d244-48b9-ac73-e512199f2a34",
       "softwareProjectId": "b9b4b340-2033-41d1-84c6-52cf63948801",
@@ -1862,7 +1867,7 @@
       "instanceName": "I2C1"
     },
     {
-      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.0.0#HAL CORE GPIO DMA Init and UART",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0#HAL CORE GPIO DMA Init and UART",
       "componentInstanceId": "28ed1d34-bf6f-4258-a760-f6874a8ccbc3",
       "needId": "e8033399-01dd-4d89-97b7-6c0bb6b0e5d3",
       "softwareProjectId": "b9b4b340-2033-41d1-84c6-52cf63948801",
@@ -1870,7 +1875,7 @@
       "instanceName": "USART2"
     },
     {
-      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.0.0#HAL CORE GPIO DMA Init and UART",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0#HAL CORE GPIO DMA Init and UART",
       "componentInstanceId": "28ed1d34-bf6f-4258-a760-f6874a8ccbc3",
       "needId": "2861f7e5-a291-458c-90fe-5862135cbf1d",
       "softwareProjectId": "b9b4b340-2033-41d1-84c6-52cf63948801",
@@ -1878,7 +1883,7 @@
       "instanceName": "USART2"
     },
     {
-      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.0.0#HAL CORE GPIO DMA Init and I2C",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.1.0#HAL CORE GPIO DMA Init and I2C",
       "componentInstanceId": "ee823985-be9c-4ad4-b5d5-cffdcc715ec8",
       "needId": "b9246211-ad31-46b2-bc4f-38e6d600223a",
       "softwareProjectId": "b9b4b340-2033-41d1-84c6-52cf63948801",
@@ -1889,325 +1894,325 @@
   "pinout-user-settings": {}
 }"""
 "File: NUCLEO-C562RE_project/.settings/hw-composition.store.json" = """
-{\r\r
-  "name": "NUCLEO-C562RE_project",\r\r
-  "boards": [\r\r
-    {\r\r
-      "type": "NORMAL",\r\r
-      "uid": "3045aef1-f811-49c0-b6c5-21e0ff44a3ed",\r\r
-      "boardUID": "STMicroelectronics.nucleo-c562re_hw-board.2.0.0$STMicroelectronics::NUCLEO-C562RE@NUC562RE$KR1",\r\r
-      "removedParts": []\r\r
-    }\r\r
-  ],\r\r
-  "version": 3,\r\r
-  "constraints": [\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "B1",\r\r
-        "pin": "1",\r\r
-        "name": "KSC721JLFS"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "2"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "GPIO",\r\r
-          "direction": "output"\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "B1",\r\r
-        "pin": "2",\r\r
-        "name": "KSC721JLFS"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "2"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "GPIO",\r\r
-          "direction": "output"\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "LD1",\r\r
-        "pin": "2",\r\r
-        "name": "19-217/G7C-AN1P2/6T"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "21"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "GPIO",\r\r
-          "direction": "input"\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "U13",\r\r
-        "pin": "L2",\r\r
-        "name": "STLINK-V3EC"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "46"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "BUS",\r\r
-          "busType": "Debug TAP",\r\r
-          "busMode": "Serial Wire Debug Master with SWO",\r\r
-          "busVersion": "1.0.0",\r\r
-          "signalType": "SWDIO",\r\r
-          "compatibleConfigurations": [\r\r
-            {\r\r
-              "signalType": "SWDIO",\r\r
-              "mode": "Serial Wire Debug Slave with SWO"\r\r
-            }\r\r
-          ]\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "U13",\r\r
-        "pin": "M11",\r\r
-        "name": "STLINK-V3EC"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "49"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "BUS",\r\r
-          "busType": "Debug TAP",\r\r
-          "busMode": "Serial Wire Debug Master with SWO",\r\r
-          "busVersion": "1.0.0",\r\r
-          "signalType": "SWCLK",\r\r
-          "compatibleConfigurations": [\r\r
-            {\r\r
-              "signalType": "SWCLK",\r\r
-              "mode": "Serial Wire Debug Slave with SWO"\r\r
-            }\r\r
-          ]\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "U13",\r\r
-        "pin": "D12",\r\r
-        "name": "STLINK-V3EC"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "55"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "BUS",\r\r
-          "busType": "Debug TAP",\r\r
-          "busMode": "Serial Wire Debug Master with SWO",\r\r
-          "busVersion": "1.0.0",\r\r
-          "signalType": "SWO",\r\r
-          "compatibleConfigurations": [\r\r
-            {\r\r
-              "signalType": "SWO",\r\r
-              "mode": "Serial Wire Debug Slave with SWO"\r\r
-            }\r\r
-          ]\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "U13",\r\r
-        "pin": "C10",\r\r
-        "name": "STLINK-V3EC"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "16"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "BUS",\r\r
-          "busType": "Serial",\r\r
-          "busMode": "Asynchronous",\r\r
-          "busVersion": "1.0.0",\r\r
-          "signalType": "RX",\r\r
-          "compatibleConfigurations": [\r\r
-            {\r\r
-              "signalType": "TX",\r\r
-              "mode": "Asynchronous"\r\r
-            }\r\r
-          ]\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "U13",\r\r
-        "pin": "A7",\r\r
-        "name": "STLINK-V3EC"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "17"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "BUS",\r\r
-          "busType": "Serial",\r\r
-          "busMode": "Asynchronous",\r\r
-          "busVersion": "1.0.0",\r\r
-          "signalType": "TX",\r\r
-          "compatibleConfigurations": [\r\r
-            {\r\r
-              "signalType": "RX",\r\r
-              "mode": "Asynchronous"\r\r
-            }\r\r
-          ]\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "X2",\r\r
-        "pin": "1",\r\r
-        "name": "NX1610SE-32.768KHz-EXS00A-MU01499"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "4"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "BUS",\r\r
-          "busType": "External Clock",\r\r
-          "busMode": "Resonator",\r\r
-          "busVersion": "1.0.0",\r\r
-          "signalType": "RES",\r\r
-          "compatibleConfigurations": [\r\r
-            {\r\r
-              "signalType": "OSC_IN",\r\r
-              "mode": "Resonator"\r\r
-            }\r\r
-          ]\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "X2",\r\r
-        "pin": "2",\r\r
-        "name": "NX1610SE-32.768KHz-EXS00A-MU01499"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "3"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "BUS",\r\r
-          "busType": "External Clock",\r\r
-          "busMode": "Resonator",\r\r
-          "busVersion": "1.0.0",\r\r
-          "signalType": "RES",\r\r
-          "compatibleConfigurations": [\r\r
-            {\r\r
-              "signalType": "OSC_IN",\r\r
-              "mode": "Resonator"\r\r
-            }\r\r
-          ]\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "X3",\r\r
-        "pin": "1",\r\r
-        "name": "NX2016SA-24MHz-EXS00A-CS10820"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "5"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "BUS",\r\r
-          "busType": "External Clock",\r\r
-          "busMode": "Resonator",\r\r
-          "busVersion": "1.0.0",\r\r
-          "signalType": "RES",\r\r
-          "compatibleConfigurations": [\r\r
-            {\r\r
-              "signalType": "OSC_IN",\r\r
-              "mode": "Resonator"\r\r
-            }\r\r
-          ]\r\r
-        }\r\r
-      ]\r\r
-    },\r\r
-    {\r\r
-      "part": {\r\r
-        "enabled": true,\r\r
-        "reference": "X3",\r\r
-        "pin": "3",\r\r
-        "name": "NX2016SA-24MHz-EXS00A-CS10820"\r\r
-      },\r\r
-      "device": {\r\r
-        "pin": "6"\r\r
-      },\r\r
-      "signals": [\r\r
-        {\r\r
-          "type": "BUS",\r\r
-          "busType": "External Clock",\r\r
-          "busMode": "Resonator",\r\r
-          "busVersion": "1.0.0",\r\r
-          "signalType": "RES",\r\r
-          "compatibleConfigurations": [\r\r
-            {\r\r
-              "signalType": "OSC_IN",\r\r
-              "mode": "Resonator"\r\r
-            }\r\r
-          ]\r\r
-        }\r\r
-      ]\r\r
-    }\r\r
-  ],\r\r
-  "floatingParts": [\r\r
-    {\r\r
-      "partUID": "STMicroelectronics.vl53l7cx_hw-part.2.0.0$STMicroelectronics&&VL53L7CXV0GC/1",\r\r
-      "instanceId": "1ca6c11c-8355-4f4b-8e14-d7e8e4a83224",\r\r
-      "reference": "SP1"\r\r
-    }\r\r
-  ]\r\r
+{
+  "name": "NUCLEO-C562RE_project",
+  "boards": [
+    {
+      "type": "NORMAL",
+      "uid": "3045aef1-f811-49c0-b6c5-21e0ff44a3ed",
+      "boardUID": "STMicroelectronics.nucleo-c562re_hw-board.2.1.0$STMicroelectronics::NUCLEO-C562RE@NUC562RE$KR1",
+      "removedParts": []
+    }
+  ],
+  "version": 3,
+  "constraints": [
+    {
+      "part": {
+        "enabled": true,
+        "reference": "B1",
+        "pin": "1",
+        "name": "KSC721JLFS"
+      },
+      "device": {
+        "pin": "2"
+      },
+      "signals": [
+        {
+          "type": "GPIO",
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "B1",
+        "pin": "2",
+        "name": "KSC721JLFS"
+      },
+      "device": {
+        "pin": "2"
+      },
+      "signals": [
+        {
+          "type": "GPIO",
+          "direction": "output"
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "LD1",
+        "pin": "2",
+        "name": "19-217/G7C-AN1P2/6T"
+      },
+      "device": {
+        "pin": "21"
+      },
+      "signals": [
+        {
+          "type": "GPIO",
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "U13",
+        "pin": "L2",
+        "name": "STLINK-V3EC"
+      },
+      "device": {
+        "pin": "46"
+      },
+      "signals": [
+        {
+          "type": "BUS",
+          "busType": "Debug TAP",
+          "busMode": "Serial Wire Debug Master with SWO",
+          "busVersion": "1.0.0",
+          "signalType": "SWDIO",
+          "compatibleConfigurations": [
+            {
+              "signalType": "SWDIO",
+              "mode": "Serial Wire Debug Slave with SWO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "U13",
+        "pin": "M11",
+        "name": "STLINK-V3EC"
+      },
+      "device": {
+        "pin": "49"
+      },
+      "signals": [
+        {
+          "type": "BUS",
+          "busType": "Debug TAP",
+          "busMode": "Serial Wire Debug Master with SWO",
+          "busVersion": "1.0.0",
+          "signalType": "SWCLK",
+          "compatibleConfigurations": [
+            {
+              "signalType": "SWCLK",
+              "mode": "Serial Wire Debug Slave with SWO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "U13",
+        "pin": "D12",
+        "name": "STLINK-V3EC"
+      },
+      "device": {
+        "pin": "55"
+      },
+      "signals": [
+        {
+          "type": "BUS",
+          "busType": "Debug TAP",
+          "busMode": "Serial Wire Debug Master with SWO",
+          "busVersion": "1.0.0",
+          "signalType": "SWO",
+          "compatibleConfigurations": [
+            {
+              "signalType": "SWO",
+              "mode": "Serial Wire Debug Slave with SWO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "U13",
+        "pin": "C10",
+        "name": "STLINK-V3EC"
+      },
+      "device": {
+        "pin": "16"
+      },
+      "signals": [
+        {
+          "type": "BUS",
+          "busType": "Serial",
+          "busMode": "Asynchronous",
+          "busVersion": "1.0.0",
+          "signalType": "RX",
+          "compatibleConfigurations": [
+            {
+              "signalType": "TX",
+              "mode": "Asynchronous"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "U13",
+        "pin": "A7",
+        "name": "STLINK-V3EC"
+      },
+      "device": {
+        "pin": "17"
+      },
+      "signals": [
+        {
+          "type": "BUS",
+          "busType": "Serial",
+          "busMode": "Asynchronous",
+          "busVersion": "1.0.0",
+          "signalType": "TX",
+          "compatibleConfigurations": [
+            {
+              "signalType": "RX",
+              "mode": "Asynchronous"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "X2",
+        "pin": "1",
+        "name": "NX1610SE-32.768KHz-EXS00A-MU01499"
+      },
+      "device": {
+        "pin": "4"
+      },
+      "signals": [
+        {
+          "type": "BUS",
+          "busType": "External Clock",
+          "busMode": "Resonator",
+          "busVersion": "1.0.0",
+          "signalType": "RES",
+          "compatibleConfigurations": [
+            {
+              "signalType": "OSC_IN",
+              "mode": "Resonator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "X2",
+        "pin": "2",
+        "name": "NX1610SE-32.768KHz-EXS00A-MU01499"
+      },
+      "device": {
+        "pin": "3"
+      },
+      "signals": [
+        {
+          "type": "BUS",
+          "busType": "External Clock",
+          "busMode": "Resonator",
+          "busVersion": "1.0.0",
+          "signalType": "RES",
+          "compatibleConfigurations": [
+            {
+              "signalType": "OSC_IN",
+              "mode": "Resonator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "X3",
+        "pin": "1",
+        "name": "NX2016SA-24MHz-EXS00A-CS10820"
+      },
+      "device": {
+        "pin": "5"
+      },
+      "signals": [
+        {
+          "type": "BUS",
+          "busType": "External Clock",
+          "busMode": "Resonator",
+          "busVersion": "1.0.0",
+          "signalType": "RES",
+          "compatibleConfigurations": [
+            {
+              "signalType": "OSC_IN",
+              "mode": "Resonator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": {
+        "enabled": true,
+        "reference": "X3",
+        "pin": "3",
+        "name": "NX2016SA-24MHz-EXS00A-CS10820"
+      },
+      "device": {
+        "pin": "6"
+      },
+      "signals": [
+        {
+          "type": "BUS",
+          "busType": "External Clock",
+          "busMode": "Resonator",
+          "busVersion": "1.0.0",
+          "signalType": "RES",
+          "compatibleConfigurations": [
+            {
+              "signalType": "OSC_IN",
+              "mode": "Resonator"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "floatingParts": [
+    {
+      "partUID": "STMicroelectronics.vl53l7cx_hw-part.2.0.0$STMicroelectronics&&VL53L7CXV0GC/1",
+      "instanceId": "1ca6c11c-8355-4f4b-8e14-d7e8e4a83224",
+      "reference": "SP1"
+    }
+  ]
 }"""
 "File: NUCLEO-C562RE_project/NUCLEO-C562RE_project.hw" = '""'
 "File: NUCLEO-C562RE_project/project.cube" = """
-{\r\r
-  "traits": [\r\r
-    {\r\r
-      "id": "43635937-d4a0-42da-ad98-1be936e231cd",\r\r
-      "name": "hardware",\r\r
-      "files": [\r\r
-        "NUCLEO-C562RE_project.hw"\r\r
-      ]\r\r
-    }\r\r
-  ],\r\r
-  "children": []\r\r
+{
+  "traits": [
+    {
+      "id": "43635937-d4a0-42da-ad98-1be936e231cd",
+      "name": "hardware",
+      "files": [
+        "NUCLEO-C562RE_project.hw"
+      ]
+    }
+  ],
+  "children": []
 }"""
 "File: c562re_53l7a1_vl53l7cx_simple_ranging.csolution.yml" = """
 # yaml-language-server: $schema=https://raw.githubusercontent.com/Open-CMSIS-Pack/devtools/schemas/projmgr/2.11.0/tools/projmgr/schemas/csolution.schema.json
@@ -2248,22 +2253,22 @@ solution:
   projects:
     - project: project/c562re_53l7a1_vl53l7cx_simple_ranging.cproject.yml
   packs:
-    - pack: STMicroelectronics::basic_stdio@2.0.0
-    - pack: STMicroelectronics::button_hw-part@2.0.0
+    - pack: STMicroelectronics::basic_stdio@2.1.0
+    - pack: STMicroelectronics::button_hw-part@2.1.0
     - pack: STMicroelectronics::CMSIS@6.3.0
-    - pack: STMicroelectronics::crystal_hw-part@2.1.0
-    - pack: STMicroelectronics::esd_hw-part@2.1.0
-    - pack: STMicroelectronics::led_hw-part@2.3.0
-    - pack: STMicroelectronics::led_part_drivers@2.0.0
-    - pack: STMicroelectronics::mcp2562fd_hw-part@2.0.0
-    - pack: STMicroelectronics::nucleo-c562re_hw-board@2.0.0
-    - pack: STMicroelectronics::st-link_hw-part@2.0.0
-    - pack: STMicroelectronics::stm32c5xx_dfp@2.0.0
-    - pack: STMicroelectronics::stm32c5xx_hal_drivers@2.0.0
-    - pack: STMicroelectronics::stm32cubemx2_templates_no_os_stm32c5@2.0.0
+    - pack: STMicroelectronics::crystal_hw-part@2.2.0
+    - pack: STMicroelectronics::esd_hw-part@2.2.0
+    - pack: STMicroelectronics::led_hw-part@2.5.0
+    - pack: STMicroelectronics::led_part_drivers@2.2.0
+    - pack: STMicroelectronics::mcp2562fd_hw-part@2.1.0
+    - pack: STMicroelectronics::nucleo-c562re_hw-board@2.1.0
+    - pack: STMicroelectronics::st-link_hw-part@2.1.0
+    - pack: STMicroelectronics::stm32c5xx_dfp@2.1.0
+    - pack: STMicroelectronics::stm32c5xx_hal_drivers@2.1.0
+    - pack: STMicroelectronics::stm32cubemx2_templates_no_os_stm32c5@2.1.0
     - pack: STMicroelectronics::syscalls@2.0.0
     - pack: STMicroelectronics::vl53l7cx_hw-part@2.0.0
-    - pack: STMicroelectronics::vl53l7cx_part_drivers@1.0.0
+    - pack: STMicroelectronics::vl53l7cx_part_drivers@1.0.1
 """
 "File: project.cube" = """
 {
@@ -2286,10 +2291,19 @@ solution:
   "$type": "https://st.com/schema/middleware-utilities#//",
   "id": "69d9a15a-2171-44ac-aba5-0d623afd87a7",
   "middleware": [
-    "FreeRTOS"
+    "USBX",
+    "STFCF",
+    "STCryptoLib",
+    "Open_Bootloader",
+    "LevelX",
+    "FreeRTOS",
+    "FileX"
   ],
   "utilities": [
+    "Thread_Safe_LibC",
     "Syscalls",
+    "Sequencer",
+    "EEPROM_Emulation",
     "Basic_STDIO"
   ]
 }"""
@@ -2350,7 +2364,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "b87e29d5-7718-4ae8-b2bc-7c527e46346a",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORE@2.0.0#HAL Generated code",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORE@2.1.0#HAL Generated code",
         "label": "STM32CubeMX2 Config:CORE",
         "expanded": true,
         "userAdded": true
@@ -2366,7 +2380,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "d043a927-de1e-4e3f-9c2c-9a48d4c7557d",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:UTILS@2.0.0#STM32C5",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:UTILS@2.0.0#STM32C5",
         "label": "STM32 LL:UTILS",
         "expanded": true,
         "userAdded": false
@@ -2374,7 +2388,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "2fdf17a6-64a1-48c0-be1a-7a08ab408189",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Codegen:Generated Code@2.0.0#HAL Common",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Codegen:Generated Code@2.0.0#HAL Common",
         "label": "STM32CubeMX2 Codegen:Generated Code",
         "expanded": true,
         "userAdded": false
@@ -2382,7 +2396,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
         "id": "1a731e6e-598d-4ee7-abdb-9f5b97bc538c",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX MPU@2.0.0#HAL CORE Init and CORTEX",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX MPU@2.1.0#HAL CORE Init and CORTEX",
         "label": "STM32CubeMX2 Config:CORTEX MPU",
         "expanded": true,
         "userAdded": true
@@ -2390,7 +2404,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
         "id": "6011cff2-b0b0-4b9d-afc6-4044bc4b63b4",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:ICACHE@2.0.0#HAL CORE Init and ICACHE",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:ICACHE@2.1.0#HAL CORE Init and ICACHE",
         "label": "STM32CubeMX2 Config:ICACHE",
         "expanded": true,
         "userAdded": true
@@ -2398,7 +2412,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "e66b375d-b8c8-413f-ae09-20d4c5ad1f41",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.0.0#HAL CORE Init GPIO and RCC",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.1.0#HAL CORE Init GPIO and RCC",
         "label": "STM32CubeMX2 Config:RCC",
         "expanded": true,
         "userAdded": true
@@ -2406,7 +2420,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
         "id": "6f280f5d-fe4f-45b5-b72c-48bd72654b5a",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.0.0#HAL CORE Init and CORTEX",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.0#HAL CORE Init and CORTEX",
         "label": "STM32CubeMX2 Config:CORTEX NVIC",
         "expanded": true,
         "userAdded": true
@@ -2414,7 +2428,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "28661ec2-5559-4157-8135-1ea785a6aa46",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:System@2.0.0#HAL System Init",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:System@2.1.0#HAL System Init",
         "label": "STM32CubeMX2 Config:System",
         "expanded": true,
         "userAdded": true
@@ -2430,7 +2444,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "dcbb28f6-b039-466a-aeac-4804232115a2",
-        "componentDescriptionId": "STMicroelectronics.stm32cubemx2_templates_no_os_stm32c5.2.0.0$STMicroelectronics::Application:stm32cubemx2_templates&no os@2.0.0#template no os dependencies",
+        "componentDescriptionId": "STMicroelectronics.stm32cubemx2_templates_no_os_stm32c5.2.1.0$STMicroelectronics::Application:stm32cubemx2_templates&no os@2.1.0#template no os dependencies",
         "label": "stm32cubemx2_templates:no os",
         "expanded": true,
         "userAdded": true
@@ -2438,7 +2452,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "9fb243ce-efa9-44fe-ba5b-0695e2ee4071",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_dfp.2.0.0$STMicroelectronics::Device:Startup@2.0.0#STM32C5",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_dfp.2.1.0$STMicroelectronics::Device:Startup@2.1.0#STM32C5",
         "label": "Startup",
         "expanded": true,
         "userAdded": false
@@ -2446,7 +2460,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
         "id": "99f7d0fc-fa98-4d19-876a-5d21025fbeca",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.0.0#HAL CORE GPIO DMA Init and I2C",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.1.0#HAL CORE GPIO DMA Init and I2C",
         "label": "STM32CubeMX2 Config:I2C",
         "expanded": true,
         "userAdded": true
@@ -2454,7 +2468,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
         "id": "2cfe70af-53a0-46ab-aac6-9213e3556d65",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.0.0#HAL CORE GPIO DMA Init and UART",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0#HAL CORE GPIO DMA Init and UART",
         "label": "STM32CubeMX2 Config:UART",
         "expanded": true,
         "userAdded": true
@@ -2462,7 +2476,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
         "id": "cbb59525-66e7-45ad-bbac-a0ae7419ff6d",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.0.0#HAL GPIO Init",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.1.0#HAL GPIO Init",
         "label": "STM32CubeMX2 Config:GPIO",
         "expanded": true,
         "userAdded": true
@@ -2470,7 +2484,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "2cec0458-20da-4630-8ec3-0d28e35ed706",
-        "componentDescriptionId": "STMicroelectronics.vl53l7cx_part_drivers.1.0.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:VL53L7CX@1.0.0#VL53L7CX CFG Condition",
+        "componentDescriptionId": "STMicroelectronics.vl53l7cx_part_drivers.1.0.1$STMicroelectronics::Board Part:STM32CubeMX2 Config:VL53L7CX@1.0.1#VL53L7CX CFG Condition",
         "label": "STM32CubeMX2 Config:VL53L7CX",
         "expanded": true,
         "userAdded": true
@@ -2478,7 +2492,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "c5fa478d-7691-4b7c-b66b-3d80fe1a007d",
-        "componentDescriptionId": "STMicroelectronics.vl53l7cx_part_drivers.1.0.0$STMicroelectronics::Board Part:Sensor:VL53L7CX Core@1.0.0#VL53L7CX Core Condition",
+        "componentDescriptionId": "STMicroelectronics.vl53l7cx_part_drivers.1.0.1$STMicroelectronics::Board Part:Sensor:VL53L7CX Core@1.0.1#VL53L7CX Core Condition",
         "label": "Sensor:VL53L7CX Core",
         "expanded": true,
         "userAdded": false
@@ -2486,7 +2500,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "61263ebb-07a9-43ee-9220-547dc5cc46ba",
-        "componentDescriptionId": "STMicroelectronics.vl53l7cx_part_drivers.1.0.0$STMicroelectronics::Board Part:Sensor:VL53L7CX IO&I2C Polling@1.0.0#VL53L7CX IO I2C Polling",
+        "componentDescriptionId": "STMicroelectronics.vl53l7cx_part_drivers.1.0.1$STMicroelectronics::Board Part:Sensor:VL53L7CX IO&I2C Polling@1.0.1#VL53L7CX IO I2C Polling",
         "label": "Sensor:I2C Polling",
         "expanded": true,
         "userAdded": false
@@ -2494,7 +2508,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "717ccc50-a892-44cc-ad14-908b03e7e1cd",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:CORTEX@2.0.0#HAL CORTEX",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:CORTEX@2.0.0#HAL CORTEX",
         "label": "STM32 HAL:CORTEX",
         "expanded": true,
         "userAdded": false
@@ -2502,7 +2516,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "ddb21be2-8775-4a6f-ab3d-3bcafb647197",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:Core@2.0.0#HAL Common",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:Core@2.0.0#HAL Common",
         "label": "STM32 HAL:Core",
         "expanded": true,
         "userAdded": false
@@ -2510,7 +2524,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "4deacaa7-b861-4771-82ac-ae747d35bede",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:DMA@2.0.0#HAL DMA",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:DMA@2.1.0#HAL DMA",
         "label": "STM32 HAL:DMA",
         "expanded": true,
         "userAdded": false
@@ -2518,23 +2532,15 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "42930d22-0e26-460e-bd56-144a7855ffa2",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:EXTI@2.0.0#HAL EXTI",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:EXTI@2.1.0#HAL EXTI",
         "label": "STM32 HAL:EXTI",
         "expanded": true,
         "userAdded": false
       },
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
-        "id": "e9c1a3db-e76b-4a56-94ee-62cc8840d21f",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:FLASH@2.0.0#HAL FLASH",
-        "label": "STM32 HAL:FLASH",
-        "expanded": true,
-        "userAdded": false
-      },
-      {
-        "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "bc857b59-6ebe-4f99-a99e-c991908af41e",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:FLASH_ITF@2.0.0#HAL FLASH_ITF",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:FLASH_ITF@2.1.0#HAL FLASH_ITF",
         "label": "STM32 HAL:FLASH_ITF",
         "expanded": true,
         "userAdded": false
@@ -2542,7 +2548,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "34ce79b1-437a-4bf8-8261-d187d4e9b0e0",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:GPIO@2.0.0#HAL GPIO",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:GPIO@2.1.0#HAL GPIO",
         "label": "STM32 HAL:GPIO",
         "expanded": true,
         "userAdded": false
@@ -2550,7 +2556,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "6ff2dc79-6a48-43c6-98b2-f1c40a60dc66",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:I2C@2.0.0#HAL I2C",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:I2C@2.0.1#HAL I2C",
         "label": "STM32 HAL:I2C",
         "expanded": true,
         "userAdded": false
@@ -2558,7 +2564,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "b6f3dd77-014d-4e5c-9ccf-c6ee998dfa55",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:ICACHE@2.0.0#HAL ICACHE",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:ICACHE@2.1.0#HAL ICACHE",
         "label": "STM32 HAL:ICACHE",
         "expanded": true,
         "userAdded": false
@@ -2566,7 +2572,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "fbc6738b-3bfb-47aa-b270-26999e9702a0",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:PWR@2.0.0#HAL PWR",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:PWR@2.0.1#HAL PWR",
         "label": "STM32 HAL:PWR",
         "expanded": true,
         "userAdded": false
@@ -2574,7 +2580,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "11570111-a077-468c-af9c-bdc09cedf27f",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:Q@2.0.0#HAL CORE",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:Q@2.0.0#HAL CORE",
         "label": "STM32 HAL:Q",
         "expanded": true,
         "userAdded": false
@@ -2582,7 +2588,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "4322a211-7b5e-4702-bc5e-9118a12e92e2",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:RCC@2.0.0#HAL RCC",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:RCC@2.0.0#HAL RCC",
         "label": "STM32 HAL:RCC",
         "expanded": true,
         "userAdded": false
@@ -2590,7 +2596,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "b833bb55-2f50-4d9a-8738-92f80bb6563b",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:UART@2.0.0#HAL UART",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:UART@2.0.1#HAL UART",
         "label": "STM32 HAL:UART",
         "expanded": true,
         "userAdded": false
@@ -2598,7 +2604,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "5b2cc84b-4ec0-4c0a-b583-3048970f4d9e",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 HAL:timebases&SYSTICK@2.0.0#Timebase NONE",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 HAL:timebases&SYSTICK@2.0.0#Timebase NONE",
         "label": "STM32 HAL:SYSTICK",
         "expanded": true,
         "userAdded": false
@@ -2606,7 +2612,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "5e6ea6e9-1851-409c-886a-2ca5e55cb685",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:BUS@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:BUS@2.0.1#LL",
         "label": "STM32 LL:BUS",
         "expanded": true,
         "userAdded": false
@@ -2614,7 +2620,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "68fb0a06-7630-4002-94fa-cae45752f36c",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:Common@2.0.0#CMSIS Core",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:Common@2.0.0#CMSIS Core",
         "label": "STM32 LL:Common",
         "expanded": true,
         "userAdded": false
@@ -2622,7 +2628,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "d039e872-fa66-4987-b346-270a76e4bdbc",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:DMA@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:DMA@2.1.0#LL",
         "label": "STM32 LL:DMA",
         "expanded": true,
         "userAdded": false
@@ -2630,7 +2636,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "31ef44e8-e355-4138-9674-366429555162",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:EXTI@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:EXTI@2.1.0#LL",
         "label": "STM32 LL:EXTI",
         "expanded": true,
         "userAdded": false
@@ -2638,7 +2644,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "da3fdac8-c1a9-4705-845d-7b1f4a1aa1e2",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:FLASH@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:FLASH@2.1.0#LL",
         "label": "STM32 LL:FLASH",
         "expanded": true,
         "userAdded": false
@@ -2646,7 +2652,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "4fdf045c-8e12-4de9-970b-ec04710b1abc",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:GPIO@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:GPIO@2.1.0#LL",
         "label": "STM32 LL:GPIO",
         "expanded": true,
         "userAdded": false
@@ -2654,7 +2660,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "67030fe1-2055-4f92-9f45-a8d2de1d38e7",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:I2C@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:I2C@2.0.0#LL",
         "label": "STM32 LL:I2C",
         "expanded": true,
         "userAdded": false
@@ -2662,7 +2668,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "ff765b17-94c3-471c-816c-c4f2a6749cb1",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:ICACHE@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:ICACHE@2.0.0#LL",
         "label": "STM32 LL:ICACHE",
         "expanded": true,
         "userAdded": false
@@ -2670,7 +2676,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "35032733-fd17-457d-a3b2-b8ce9af123e3",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:PWR@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:PWR@2.0.0#LL",
         "label": "STM32 LL:PWR",
         "expanded": true,
         "userAdded": false
@@ -2678,7 +2684,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "f86423e2-4222-4252-a8f4-e1ee5b5c7b14",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:RCC@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:RCC@2.0.0#LL",
         "label": "STM32 LL:RCC",
         "expanded": true,
         "userAdded": false
@@ -2686,7 +2692,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "508c05f5-23a5-4f54-a41f-642b5f396f90",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:SBS@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:SBS@2.0.0#LL",
         "label": "STM32 LL:SBS",
         "expanded": true,
         "userAdded": false
@@ -2694,7 +2700,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "71ffe642-ace9-4ab6-bc79-194824b30af7",
-        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:USART@2.0.0#LL",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:USART@2.0.0#LL",
         "label": "STM32 LL:USART",
         "expanded": true,
         "userAdded": false
@@ -2718,7 +2724,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
         "id": "c46ee11a-a054-41b4-a443-59d05d63b32e",
-        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.0.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.0.0#LED CFG Condition",
+        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.1.0#LED CFG Condition",
         "label": "STM32CubeMX2 Config:LED",
         "expanded": true,
         "userAdded": true
@@ -2726,7 +2732,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "b94004f7-2690-4f66-bd22-ff90a205c2bb",
-        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.0.0$STMicroelectronics::Board Part:LED:GPIO@1.0.0#HAL GPIO",
+        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.2.0$STMicroelectronics::Board Part:LED:GPIO@1.0.0#HAL GPIO",
         "label": "LED:GPIO",
         "expanded": true,
         "userAdded": false
@@ -2734,7 +2740,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "3ff114f8-41d0-4456-900c-8b37e1b4f68e",
-        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config",
+        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config",
         "label": "STM32CubeMX2 Config:Basic stdio",
         "expanded": true,
         "userAdded": true
@@ -2742,7 +2748,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "2b6b3812-417e-4f88-97d3-a4d001527e95",
-        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:Basic stdio:Core@1.0.0#interface",
+        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:Basic stdio:Core@1.1.0#interface",
         "label": "Basic stdio:Core",
         "expanded": true,
         "userAdded": false
@@ -2750,7 +2756,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "6d28e926-0f39-461b-a58f-5fa4cf210e0f",
-        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.0.0#STM32 HAL UART",
+        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.1.0#STM32 HAL UART",
         "label": "Basic stdio:UART",
         "expanded": true,
         "userAdded": false
@@ -3001,17 +3007,6 @@ solution:
         "$type": "http://www.eclipse.org/emfcloud/modelserver/notation#//Shape",
         "semanticElement": {
           "uri": "42930d22-0e26-460e-bd56-144a7855ffa2"
-        },
-        "position": {
-          "x": 0,
-          "y": 0
-        }
-      },
-      {
-        "$id": "ddb80f92-85f2-42fc-b6aa-347199894e0a",
-        "$type": "http://www.eclipse.org/emfcloud/modelserver/notation#//Shape",
-        "semanticElement": {
-          "uri": "e9c1a3db-e76b-4a56-94ee-62cc8840d21f"
         },
         "position": {
           "x": 0,
@@ -3333,7 +3328,7 @@ solution:
 {
   "software": {
     "model": {
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORE@2.0.0#HAL Generated code": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORE@2.1.0#HAL Generated code": [
         {
           "index": 0,
           "instanceId": "f7fe1a2b-f78c-4e40-81b1-92b550edbc38",
@@ -3376,13 +3371,15 @@ solution:
                 "use_hal_aes_ctr_algo": false,
                 "use_hal_aes_dma": false,
                 "use_hal_aes_ecb_cbc_algo": false,
-                "use_hal_aes_gcm_gmac_algo": false
+                "use_hal_aes_gcm_gmac_algo": false,
+                "use_hal_aes_rng_recovery": true
               },
               "ccb_feature": {
                 "use_register_callback": false,
                 "user_data": false,
                 "get_last_errors": false,
-                "clk_enable_model": "HAL_CLK_ENABLE_NO"
+                "clk_enable_model": "HAL_CLK_ENABLE_NO",
+                "use_hal_ccb_rng_recovery": true
               },
               "comp_feature": {
                 "use_register_callback": false,
@@ -3525,7 +3522,8 @@ solution:
                 "use_register_callback": false,
                 "user_data": false,
                 "get_last_errors": false,
-                "clk_enable_model": "HAL_CLK_ENABLE_NO"
+                "clk_enable_model": "HAL_CLK_ENABLE_NO",
+                "use_hal_pka_rng_recovery": true
               },
               "rcc_feature": {
                 "use_hal_rcc_reset_periph_clock_management": false,
@@ -3600,7 +3598,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX MPU@2.0.0#HAL CORE Init and CORTEX": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX MPU@2.1.0#HAL CORE Init and CORTEX": [
         {
           "index": 1,
           "instanceId": "d5e82265-9e39-4d86-bb42-e53c154080ea",
@@ -3617,7 +3615,8 @@ solution:
               "basic": {
                 "mpu_enabled": true,
                 "default_map_enabled": true,
-                "during_hardfault": false
+                "during_hardfault": false,
+                "enable_mem_management_fault": true
               },
               "additional": {
                 "attributes": [
@@ -3741,7 +3740,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:ICACHE@2.0.0#HAL CORE Init and ICACHE": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:ICACHE@2.1.0#HAL CORE Init and ICACHE": [
         {
           "index": 2,
           "instanceId": "7644662a-a937-424c-899e-ef9b0b5e04a0",
@@ -3813,7 +3812,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.0.0#HAL CORE Init GPIO and RCC": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.1.0#HAL CORE Init GPIO and RCC": [
         {
           "index": 3,
           "instanceId": "826a8632-2ccb-4dbb-ab64-92eca3b862e3",
@@ -3840,7 +3839,8 @@ solution:
                   "drive_capability": "LOW",
                   "enable_css": false,
                   "startup_time": 5000
-                }
+                },
+                "system_clock_frequency": "144 MHz"
               },
               "additional": {
                 "hsi": {
@@ -3865,7 +3865,7 @@ solution:
                       {
                         "needType": "need.pinout.signals",
                         "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.0.0#HAL CORE Init GPIO and RCC",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.1.0#HAL CORE Init GPIO and RCC",
                         "componentInstanceId": "826a8632-2ccb-4dbb-ab64-92eca3b862e3",
                         "selector": "OSC_IN",
                         "id": "ed7c9f5e-5971-497b-87b2-4a5319d8debc",
@@ -3883,7 +3883,7 @@ solution:
                       {
                         "needType": "need.pinout.signals",
                         "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.0.0#HAL CORE Init GPIO and RCC",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.1.0#HAL CORE Init GPIO and RCC",
                         "componentInstanceId": "826a8632-2ccb-4dbb-ab64-92eca3b862e3",
                         "selector": "OSC_OUT",
                         "id": "278311d9-3802-4081-a583-0f5349d4ef0a",
@@ -3904,7 +3904,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.0.0#HAL CORE Init and CORTEX": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.0#HAL CORE Init and CORTEX": [
         {
           "index": 4,
           "instanceId": "d42bee66-956f-4abb-85ce-696202aa8a73",
@@ -3927,7 +3927,7 @@ solution:
                       {
                         "needType": "need.interrupt.lines",
                         "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.0.0#HAL CORE Init and CORTEX",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.0#HAL CORE Init and CORTEX",
                         "componentInstanceId": "d42bee66-956f-4abb-85ce-696202aa8a73",
                         "selector": "system:DebugMonitor",
                         "id": "6234bc18-a736-45cf-acdf-0b91b1bdc649",
@@ -3940,7 +3940,7 @@ solution:
                       {
                         "needType": "need.interrupt.lines",
                         "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.0.0#HAL CORE Init and CORTEX",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.0#HAL CORE Init and CORTEX",
                         "componentInstanceId": "d42bee66-956f-4abb-85ce-696202aa8a73",
                         "selector": "system:SVC",
                         "id": "7754defa-b148-485d-b811-473e4ea00cfe",
@@ -3953,7 +3953,7 @@ solution:
                       {
                         "needType": "need.interrupt.lines",
                         "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.0.0#HAL CORE Init and CORTEX",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.0#HAL CORE Init and CORTEX",
                         "componentInstanceId": "d42bee66-956f-4abb-85ce-696202aa8a73",
                         "selector": "system:PendSV",
                         "id": "90da46e7-aea2-4dba-aff8-4d62dfddc13d",
@@ -3967,7 +3967,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:System@2.0.0#HAL System Init": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:System@2.1.0#HAL System Init": [
         {
           "index": 5,
           "instanceId": "7a35b146-6c2f-4e0f-b91a-6a908374b9a1",
@@ -3976,16 +3976,96 @@ solution:
           "settings": {
             "parameters": {
               "system_configuration": {
-                "icache_enable": true
+                "icache_enable": true,
+                "rcc_rst": false,
+                "use_vdd_value": false
               },
               "code_generation": {
                 "optim_enable": true,
-                "strategy": "HW"
+                "strategy": "HW",
+                "exti_callback_user_data": false
               },
               "debug": {
                 "assert_dbg_param": false,
                 "assert_dbg_state": false
-              }
+              },
+              "generated_function_calls_not_ranked": [
+                {
+                  "_foreignKey": "MPU",
+                  "callable": true,
+                  "generated": true,
+                  "hw_instance": "MPU",
+                  "layer": "HAL",
+                  "mode": "",
+                  "name": "mx_cortex_mpu_init",
+                  "peripheral": "CORTEX MPU"
+                },
+                {
+                  "_foreignKey": "NVIC",
+                  "callable": true,
+                  "generated": true,
+                  "hw_instance": "NVIC",
+                  "layer": "HAL",
+                  "mode": "",
+                  "name": "mx_cortex_nvic_init",
+                  "peripheral": "CORTEX NVIC"
+                },
+                {
+                  "_foreignKey": "ICACHE",
+                  "callable": true,
+                  "generated": true,
+                  "hw_instance": "ICACHE",
+                  "layer": "HAL",
+                  "mode": "",
+                  "name": "mx_icache_init",
+                  "peripheral": "ICACHE"
+                },
+                {
+                  "_foreignKey": "RCC",
+                  "callable": true,
+                  "generated": true,
+                  "hw_instance": "RCC",
+                  "layer": "HAL",
+                  "mode": "",
+                  "name": "mx_rcc_init",
+                  "peripheral": "RCC"
+                }
+              ],
+              "generated_function_calls": [
+                {
+                  "_foreignKey": "I2C1",
+                  "_rank": 0,
+                  "callable": true,
+                  "generated": true,
+                  "hw_instance": "I2C1",
+                  "layer": "HAL",
+                  "mode": "I2C",
+                  "name": "mx_i2c1_i2c_init",
+                  "peripheral": "I2C"
+                },
+                {
+                  "_foreignKey": "gpio_default",
+                  "_rank": 1,
+                  "callable": true,
+                  "generated": true,
+                  "hw_instance": "gpio_default",
+                  "layer": "HAL",
+                  "mode": "",
+                  "name": "mx_gpio_default_init",
+                  "peripheral": "GPIO"
+                },
+                {
+                  "_foreignKey": "USART2",
+                  "_rank": 2,
+                  "callable": true,
+                  "generated": true,
+                  "hw_instance": "USART2",
+                  "layer": "HAL",
+                  "mode": "UART",
+                  "name": "mx_usart2_uart_init",
+                  "peripheral": "UART"
+                }
+              ]
             }
           }
         }
@@ -4013,7 +4093,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.0.0#HAL CORE GPIO DMA Init and I2C": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.1.0#HAL CORE GPIO DMA Init and I2C": [
         {
           "index": 7,
           "instanceId": "ee823985-be9c-4ad4-b5d5-cffdcc715ec8",
@@ -4048,7 +4128,7 @@ solution:
                       {
                         "needType": "need.pinout.signals",
                         "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.0.0#HAL CORE GPIO DMA Init and I2C",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.1.0#HAL CORE GPIO DMA Init and I2C",
                         "componentInstanceId": "ee823985-be9c-4ad4-b5d5-cffdcc715ec8",
                         "selector": "SCL",
                         "id": "b9246211-ad31-46b2-bc4f-38e6d600223a",
@@ -4075,7 +4155,7 @@ solution:
                       {
                         "needType": "need.pinout.signals",
                         "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.0.0#HAL CORE GPIO DMA Init and I2C",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.1.0#HAL CORE GPIO DMA Init and I2C",
                         "componentInstanceId": "ee823985-be9c-4ad4-b5d5-cffdcc715ec8",
                         "selector": "SDA",
                         "id": "7a272de7-d244-48b9-ac73-e512199f2a34",
@@ -4111,7 +4191,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.0.0#HAL GPIO Init": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.1.0#HAL GPIO Init": [
         {
           "index": 8,
           "instanceId": "bc7ef7f2-efe3-4fda-9d15-dc84e152d9c6",
@@ -4182,7 +4262,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.vl53l7cx_part_drivers.1.0.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:VL53L7CX@1.0.0#VL53L7CX CFG Condition": [
+      "STMicroelectronics.vl53l7cx_part_drivers.1.0.1$STMicroelectronics::Board Part:STM32CubeMX2 Config:VL53L7CX@1.0.1#VL53L7CX CFG Condition": [
         {
           "index": 9,
           "instanceId": "a55afdf3-0821-4853-99d7-2aaefca2f6ea",
@@ -4220,7 +4300,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.led_part_drivers.2.0.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.0.0#LED CFG Condition": [
+      "STMicroelectronics.led_part_drivers.2.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.1.0#LED CFG Condition": [
         {
           "index": 10,
           "instanceId": "dbeff0a4-a59a-4566-8cb5-aa58dc1afb42",
@@ -4248,7 +4328,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config": [
+      "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config": [
         {
           "index": 11,
           "instanceId": "e589af8a-aa46-4c92-99c1-74c3719b91b3",
@@ -4272,7 +4352,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.0.0#HAL CORE GPIO DMA Init and UART": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0#HAL CORE GPIO DMA Init and UART": [
         {
           "index": 12,
           "instanceId": "28ed1d34-bf6f-4258-a760-f6874a8ccbc3",
@@ -4319,7 +4399,7 @@ solution:
                       {
                         "needType": "need.pinout.signals",
                         "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.0.0#HAL CORE GPIO DMA Init and UART",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0#HAL CORE GPIO DMA Init and UART",
                         "componentInstanceId": "28ed1d34-bf6f-4258-a760-f6874a8ccbc3",
                         "selector": "RX",
                         "id": "e8033399-01dd-4d89-97b7-6c0bb6b0e5d3",
@@ -4337,7 +4417,7 @@ solution:
                       {
                         "needType": "need.pinout.signals",
                         "projectUri": "cube:ac3db731-4911-43c2-a55a-5ac6d481133e/b9b4b340-2033-41d1-84c6-52cf63948801",
-                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.0.0#HAL CORE GPIO DMA Init and UART",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0#HAL CORE GPIO DMA Init and UART",
                         "componentInstanceId": "28ed1d34-bf6f-4258-a760-f6874a8ccbc3",
                         "selector": "TX",
                         "id": "2861f7e5-a291-458c-90fe-5862135cbf1d",
@@ -4363,7 +4443,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.stm32c5xx_hal_drivers.2.0.0$STMicroelectronics::Device:STM32 LL:GPIO@2.0.0#LL": [
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.1.0$STMicroelectronics::Device:STM32 LL:GPIO@2.1.0#LL": [
         {
           "index": 0,
           "needId": "ed7c9f5e-5971-497b-87b2-4a5319d8debc",
@@ -4698,34 +4778,33 @@ project:
       for-context:
         - .debug_IAR
   components:
-    - component: STMicroelectronics::Application:stm32cubemx2_templates&no os@2.0.0
+    - component: STMicroelectronics::Application:stm32cubemx2_templates&no os@2.1.0
     - component: STMicroelectronics::Board Part:LED:GPIO@1.0.0
-    - component: STMicroelectronics::Board Part:Sensor:VL53L7CX Core@1.0.0
-    - component: STMicroelectronics::Board Part:Sensor:VL53L7CX IO&I2C Polling@1.0.0
-    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.0.0
-    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:VL53L7CX@1.0.0
+    - component: STMicroelectronics::Board Part:Sensor:VL53L7CX Core@1.0.1
+    - component: STMicroelectronics::Board Part:Sensor:VL53L7CX IO&I2C Polling@1.0.1
+    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.1.0
+    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:VL53L7CX@1.0.1
     - component: STMicroelectronics::CMSIS:CORE@6.2.0
-    - component: STMicroelectronics::Device:Startup@2.0.0
+    - component: STMicroelectronics::Device:Startup@2.1.0
     - component: STMicroelectronics::Device:STM32 HAL:Core@2.0.0
     - component: STMicroelectronics::Device:STM32 HAL:CORTEX@2.0.0
-    - component: STMicroelectronics::Device:STM32 HAL:DMA@2.0.0
-    - component: STMicroelectronics::Device:STM32 HAL:EXTI@2.0.0
-    - component: STMicroelectronics::Device:STM32 HAL:FLASH@2.0.0
-    - component: STMicroelectronics::Device:STM32 HAL:FLASH_ITF@2.0.0
-    - component: STMicroelectronics::Device:STM32 HAL:GPIO@2.0.0
-    - component: STMicroelectronics::Device:STM32 HAL:I2C@2.0.0
-    - component: STMicroelectronics::Device:STM32 HAL:ICACHE@2.0.0
-    - component: STMicroelectronics::Device:STM32 HAL:PWR@2.0.0
+    - component: STMicroelectronics::Device:STM32 HAL:DMA@2.1.0
+    - component: STMicroelectronics::Device:STM32 HAL:EXTI@2.1.0
+    - component: STMicroelectronics::Device:STM32 HAL:FLASH_ITF@2.1.0
+    - component: STMicroelectronics::Device:STM32 HAL:GPIO@2.1.0
+    - component: STMicroelectronics::Device:STM32 HAL:I2C@2.0.1
+    - component: STMicroelectronics::Device:STM32 HAL:ICACHE@2.1.0
+    - component: STMicroelectronics::Device:STM32 HAL:PWR@2.0.1
     - component: STMicroelectronics::Device:STM32 HAL:Q@2.0.0
     - component: STMicroelectronics::Device:STM32 HAL:RCC@2.0.0
     - component: STMicroelectronics::Device:STM32 HAL:timebases&SYSTICK@2.0.0
-    - component: STMicroelectronics::Device:STM32 HAL:UART@2.0.0
-    - component: STMicroelectronics::Device:STM32 LL:BUS@2.0.0
+    - component: STMicroelectronics::Device:STM32 HAL:UART@2.0.1
+    - component: STMicroelectronics::Device:STM32 LL:BUS@2.0.1
     - component: STMicroelectronics::Device:STM32 LL:Common@2.0.0
-    - component: STMicroelectronics::Device:STM32 LL:DMA@2.0.0
-    - component: STMicroelectronics::Device:STM32 LL:EXTI@2.0.0
-    - component: STMicroelectronics::Device:STM32 LL:FLASH@2.0.0
-    - component: STMicroelectronics::Device:STM32 LL:GPIO@2.0.0
+    - component: STMicroelectronics::Device:STM32 LL:DMA@2.1.0
+    - component: STMicroelectronics::Device:STM32 LL:EXTI@2.1.0
+    - component: STMicroelectronics::Device:STM32 LL:FLASH@2.1.0
+    - component: STMicroelectronics::Device:STM32 LL:GPIO@2.1.0
     - component: STMicroelectronics::Device:STM32 LL:I2C@2.0.0
     - component: STMicroelectronics::Device:STM32 LL:ICACHE@2.0.0
     - component: STMicroelectronics::Device:STM32 LL:PWR@2.0.0
@@ -4734,17 +4813,17 @@ project:
     - component: STMicroelectronics::Device:STM32 LL:USART@2.0.0
     - component: STMicroelectronics::Device:STM32 LL:UTILS@2.0.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Codegen:Generated Code@2.0.0
-    - component: STMicroelectronics::Device:STM32CubeMX2 Config:CORE@2.0.0
-    - component: STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX MPU@2.0.0
-    - component: STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.0.0
-    - component: STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.0.0
-    - component: STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.0.0
-    - component: STMicroelectronics::Device:STM32CubeMX2 Config:ICACHE@2.0.0
-    - component: STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.0.0
-    - component: STMicroelectronics::Device:STM32CubeMX2 Config:System@2.0.0
-    - component: STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.0.0
-    - component: STMicroelectronics::Utility:Basic stdio:Core@1.0.0
-    - component: STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.0.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:CORE@2.1.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX MPU@2.1.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.1.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:I2C@2.1.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:ICACHE@2.1.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.1.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:System@2.1.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0
+    - component: STMicroelectronics::Utility:Basic stdio:Core@1.1.0
+    - component: STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.1.0
     - component: STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0
     - component: STMicroelectronics::Utility:STM32CubeMX2 Config:syscalls@1.0.0
     - component: STMicroelectronics::Utility:syscalls&Standalone syscalls@1.0.0
@@ -4767,4 +4846,4 @@ project:
 ["Project Description"]
 workingAreaId = "e8e8434b-20ab-40e9-aa9f-eafc2d38df29"
 version = "1"
-mx2Version = "1.0.0"
+mx2Version = "1.2.0"

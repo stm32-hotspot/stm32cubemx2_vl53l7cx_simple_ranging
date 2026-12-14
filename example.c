@@ -107,7 +107,7 @@ app_status_t app_process(void)
     {
       for (uint8_t j = 0; j < result.zone_result[i].number_of_targets; j++)
       {
-        PRINTF("[INFO] Step 2: Vl53l7cx[%.2d] = Distance:%.4" PRIu32 "mm, Ambient:%.5" PRIu32 "kcps/spad,"
+        PRINTF("[INFO] Step 2: VL53L7CX[%.2d] = Distance:%.4" PRIu32 "mm, Ambient:%.5" PRIu32 "kcps/spad,"
                " Signal:%.5" PRIu32 "kcps/spad, Status:%.3" PRIu32 "\r\n",
                i * result.zone_result[i].number_of_targets + j,
                (uint32_t)result.zone_result[i].distance[j],

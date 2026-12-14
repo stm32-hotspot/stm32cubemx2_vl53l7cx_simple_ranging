@@ -6,15 +6,15 @@ This example demonstrates how to use the VL53L7CX part driver with STM32CubeMX2.
 
 # Update history
 
-<label for="collapse-v-1-0-0" aria-hidden="true">**1.0.0 / 17-April-2026**</label>
+<label for="collapse-v-1-0-1" aria-hidden="true">**1.0.1 / 09-October-2026**</label>
 <div>
 
 
 ## Main changes
 
-### First release
+### Patch release
 
-Initial release of the VL53L7CX simple_ranging example for STM32CubeMX2.
+Use the 1.0.1 version of part driver.
 
 ## Known limitations
 
@@ -22,7 +22,7 @@ No limitation raised for this example.
 
 ## Dependencies
 
-Configuration and code generation features require STM32CubeMX2 >= 1.0.0.
+Configuration and code generation features require STM32CubeMX2 >= 1.2.0.
 
 </div>
 
